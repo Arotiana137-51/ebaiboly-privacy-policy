@@ -194,7 +194,7 @@
         <section lang="en" class="lang-divider">
             <span class="lang-badge">EN</span>
             <h1>Privacy Policy - e-Baiboly</h1>
-            <p class="last-updated">Last updated: 2026-09-01</p>
+            <p class="last-updated">Last updated: 2026-09-17</p>
 
             <p>e-Baiboly is a Bible and hymnal reader application. This privacy policy explains how we handle your data.</p>
 
@@ -213,20 +213,28 @@
             <h2>Data Collected</h2>
             <ul>
                 <li>No account is required. We respect your privacy</li>
-                <li>Your favorites, history, and settings are stored locally on your device.</li>
+                <li>Your favorites, history, highlights, notes, and settings are stored locally on your device.</li>
                 <li>If you use the "Report issue" feature, the app may send the reported text/reference and your comment to the developer endpoint configured in the app.</li>
+                <li>Crash reports: if the app crashes, a technical report (error message and stack trace, with no personal data) is sent to the same developer endpoint on the next launch so the bug can be fixed.</li>
+                <li>The home-screen widget ("Sakafom-panahy") reads a small file the app writes on your device with the upcoming daily verses. Nothing is transmitted for it.</li>
             </ul>
 
-            <h2>Issue Reporting and Cloudflare</h2>
-            <p>The "Report issue" feature is optional. When you submit a report, the app sends your report over HTTPS to a developer endpoint hosted on Cloudflare Workers.</p>
+            <h2>Issue Reporting, Crash Reports and Cloudflare</h2>
+            <p>The "Report issue" feature is optional. When you submit a report, the app sends your report over HTTPS to a developer endpoint hosted on Cloudflare Workers. Crash reports are sent to the same endpoint automatically.</p>
             <ul>
                 <li>Issue reports are intended for anonymous typographical/content corrections. No account is required and the app does not ask for your name, email address, phone number, or any other direct personal identifier when you submit a report.</li>
+                <li>Crash reports contain only technical information about the error. They are not linked to you and are not used for advertising or tracking.</li>
+            </ul>
+
+            <h2>Content Updates</h2>
+            <ul>
+                <li>On launch, the app may download small text corrections (for example, a corrected verse) from the developer's website. No personal data is sent with this request, and no code is downloaded.</li>
             </ul>
 
             <h2>How Data Is Used</h2>
             <ul>
                 <li>Favorites, history, and settings are used to provide personalized reading and navigation within the app.</li>
-                <li>Reported issues are used to improve app quality and fix bugs.</li>
+                <li>Reported issues and crash reports are used to improve app quality and fix bugs.</li>
             </ul>
 
             <h2>Data Security</h2>
@@ -251,13 +259,16 @@
             <h2>Permissions</h2>
             <ul>
                 <li>Internet access may be used for optional features (for example, reporting).</li>
-                <li>The app may request notification permission to show a reminder ("Ora famakiana tiana" / preferred reading-time reminder). This is only requested if you turn that optional feature on. The reminder is delivered entirely on your device — nothing is collected or transmitted for it.</li>
+                <li>The app may request notification permission to show a reminder ("Ora famakiana tiana" / preferred reading-time reminder) or the daily verse. This is only requested if you turn that optional feature on. The notification is delivered entirely on your device — nothing is collected or transmitted for it.</li>
+                <li>Photos: when you choose a photo from your gallery as the background of a shared verse card or of the widget, the app reads that one image. It stays on your device and is never uploaded.</li>
             </ul>
 
             <h2>Third-Party Services</h2>
             <ul>
                 <li>The app may use third-party libraries required for functionality. No advertising SDK is included by default.</li>
                 <li>Third-party libraries do not have access to your personal data beyond what is necessary for their functionality.</li>
+                <li>The app may occasionally show the system "rate this app" dialog provided by Apple or Google. That dialog is handled entirely by the store; the app receives no information from it.</li>
+                <li>Sharing a verse card uses your device's share sheet. What you share, and with whom, is handled by the app you choose to share to.</li>
             </ul>
 
             <h2>Changes to This Policy</h2>
